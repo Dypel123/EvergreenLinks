@@ -1,0 +1,17 @@
+name: EvergreenLinks
+version: '1.0.0'
+main: evergreen.Links.EvergreenLinks
+api-version: '1.21'
+author: Dypel
+description: Adds a "Server Links" tab to the game menu.
+
+commands:
+  evergreenlinks:
+    description: Reload server links
+    permission: evergreen.links.reload
+    aliases:
+      - elinks
+
+permissions:
+  evergreen.links.reload:
+    default: op
